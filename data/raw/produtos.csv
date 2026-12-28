@@ -1,0 +1,32 @@
+produto_id,nome_produto,categoria,preco_unitario,custo_unitario
+1,Fone Bluetooth Noise Cancelling,Eletrônicos,349.9,262.0
+2,Teclado Mecânico Sem Fio,Eletrônicos,429.9,326.0
+3,Mouse Ergonômico Pro,Eletrônicos,189.9,142.0
+4,Monitor 24'' Full HD IPS,Eletrônicos,899.9,710.0
+5,Carregador Portátil 20000mAh,Eletrônicos,159.9,118.0
+6,Webcam Full HD 1080p,Eletrônicos,249.9,190.0
+7,Smartwatch Fitness GPS,Eletrônicos,549.9,428.0
+8,Cafeteira Elétrica Programável,Casa & Decoração,279.9,148.0
+9,Jogo de Lençol Algodão 400 Fios,Casa & Decoração,229.9,112.0
+10,Luminária de Mesa LED Minimalista,Casa & Decoração,139.9,68.0
+11,Kit Potes Herméticos 10 Peças,Casa & Decoração,149.9,71.0
+12,Difusor Aromático Ultrassônico,Casa & Decoração,119.9,56.0
+13,"Tapete Sala Geométrico 2x1,5m",Casa & Decoração,319.9,168.0
+14,Sérum Facial Vitamina C 30ml,Beleza & Cuidados,114.9,51.0
+15,Protetor Solar Facial FPS 60,Beleza & Cuidados,89.9,42.0
+16,Kit Hidratação Capilar Profissional,Beleza & Cuidados,169.9,79.0
+17,Escova Secadora Modeladora,Beleza & Cuidados,199.9,98.0
+18,Hidratante Corporal Ácido Hialurônico,Beleza & Cuidados,79.9,35.0
+19,Tênis Corrida Amortecimento,Esportes & Lazer,389.9,238.0
+20,Garrafa Térmica Inox 750ml,Esportes & Lazer,99.9,52.0
+21,Tapete Yoga Antiderrapante,Esportes & Lazer,129.9,69.0
+22,Kit Elásticos de Treino 5 Níveis,Esportes & Lazer,74.9,38.0
+23,Mochila Esportiva Impermeável,Esportes & Lazer,219.9,125.0
+24,Jaqueta Corta-Vento Unissex,Moda,249.9,145.0
+25,Camiseta Básica Algodão Pima,Moda,89.9,46.0
+26,Calça Jeans Slim Stretch,Moda,199.9,114.0
+27,Mochila Executiva Notebook 15'',Moda,269.9,154.0
+28,Cadeira Escritório Ergonômica,Escritório,749.9,472.0
+29,Suporte Articulado para Monitor,Escritório,189.9,106.0
+30,Caderno Inteligente Reposicionável,Escritório,94.9,45.0
+31,Apoio Ergonômico para Pés,Escritório,109.9,58.0

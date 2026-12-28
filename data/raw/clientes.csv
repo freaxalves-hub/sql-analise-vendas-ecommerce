@@ -1,0 +1,681 @@
+cliente_id,nome,cidade,estado,regiao,canal_aquisicao,data_cadastro
+1,Henrique Silva,Salvador,BA,Nordeste,Busca Orgânica,2024-02-20
+2,Felipe Vieira,Belo Horizonte,MG,Sudeste,Busca Orgânica,2024-05-11
+3,Bruno Fernandes,São Paulo,SP,Sudeste,Redes Sociais,2025-04-11
+4,Patrícia Vieira,Campinas,SP,Sudeste,Indicação,2025-11-16
+5,Matheus Costa,Campinas,SP,Sudeste,Busca Orgânica,2025-11-20
+6,Felipe Martins,São Paulo,SP,Sudeste,Indicação,2025-06-10
+7,Camila Monteiro,Belo Horizonte,MG,Sudeste,Busca Orgânica,2024-10-22
+8,Tatiana Rocha,Porto Alegre,RS,Sul,Indicação,2025-05-14
+9,Eduarda Santos,Florianópolis,SC,Sul,Redes Sociais,2023-12-21
+10,Gabriela Martins,Campinas,SP,Sudeste,Redes Sociais,2024-10-08
+11,Fernanda Alves,Florianópolis,SC,Sul,Redes Sociais,2025-08-30
+12,Karina Fernandes,Salvador,BA,Nordeste,Busca Orgânica,2024-10-23
+13,Olívia Dias,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2023-11-27
+14,Camila Costa,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2025-05-03
+15,Amanda Alves,Florianópolis,SC,Sul,Anúncios Pagos,2025-07-20
+16,Rafaela Rodrigues,Campinas,SP,Sudeste,Anúncios Pagos,2024-06-26
+17,Matheus Vieira,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-02-19
+18,Felipe Mendes,São Paulo,SP,Sudeste,Busca Orgânica,2025-07-04
+19,Matheus Barbosa,São Paulo,SP,Sudeste,Anúncios Pagos,2025-01-22
+20,Ana Dias,Salvador,BA,Nordeste,Redes Sociais,2025-04-02
+21,Caio Souza,Campinas,SP,Sudeste,Busca Orgânica,2023-10-04
+22,Rafaela Soares,Recife,PE,Nordeste,Anúncios Pagos,2024-01-17
+23,Vinícius Rocha,Curitiba,PR,Sul,Busca Orgânica,2024-10-17
+24,Ana Barbosa,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-10-06
+25,Vinícius Pereira,São Paulo,SP,Sudeste,Indicação,2023-12-20
+26,Vanessa Oliveira,Manaus,AM,Norte,Anúncios Pagos,2024-02-06
+27,Thiago Fernandes,São Paulo,SP,Sudeste,Anúncios Pagos,2025-06-13
+28,Nathan Fernandes,Recife,PE,Nordeste,Redes Sociais,2025-09-30
+29,Gustavo Almeida,Brasília,DF,Centro-Oeste,Anúncios Pagos,2024-06-10
+30,Caio Silva,Porto Alegre,RS,Sul,Busca Orgânica,2024-05-13
+31,Daniel Pereira,São Paulo,SP,Sudeste,Busca Orgânica,2024-09-03
+32,Pedro Lima,Florianópolis,SC,Sul,Busca Orgânica,2024-02-13
+33,Thiago Pereira,Recife,PE,Nordeste,Indicação,2024-04-12
+34,Matheus Ribeiro,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2025-10-16
+35,Gabriela Santos,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2024-01-20
+36,Mariana Fernandes,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2024-07-12
+37,Eduarda Almeida,Fortaleza,CE,Nordeste,Indicação,2024-01-09
+38,Ana Oliveira,Goiânia,GO,Centro-Oeste,Indicação,2024-03-19
+39,Thiago Alves,Brasília,DF,Centro-Oeste,E-mail Marketing,2024-03-17
+40,Juliana Lima,Goiânia,GO,Centro-Oeste,Indicação,2024-07-19
+41,Vanessa Rodrigues,São Paulo,SP,Sudeste,Busca Orgânica,2023-11-29
+42,Daniel Monteiro,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2025-01-31
+43,Karina Santos,Manaus,AM,Norte,Busca Orgânica,2024-04-08
+44,Eduarda Dias,Brasília,DF,Centro-Oeste,Anúncios Pagos,2025-05-06
+45,Camila Barbosa,São Paulo,SP,Sudeste,Redes Sociais,2025-05-01
+46,Rafaela Alves,Florianópolis,SC,Sul,Anúncios Pagos,2024-06-28
+47,Vinícius Almeida,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2023-12-14
+48,Gabriela Oliveira,Curitiba,PR,Sul,Anúncios Pagos,2024-02-13
+49,Eduarda Pereira,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2025-04-09
+50,Ana Dias,Fortaleza,CE,Nordeste,Anúncios Pagos,2025-08-10
+51,Isabela Lima,São Paulo,SP,Sudeste,Busca Orgânica,2025-04-19
+52,Tatiana Barbosa,São Paulo,SP,Sudeste,Anúncios Pagos,2025-09-03
+53,Rafaela Soares,Belo Horizonte,MG,Sudeste,E-mail Marketing,2023-11-22
+54,Matheus Lima,São Paulo,SP,Sudeste,Anúncios Pagos,2024-02-11
+55,Rafaela Ferreira,Salvador,BA,Nordeste,Anúncios Pagos,2024-12-11
+56,Henrique Oliveira,Goiânia,GO,Centro-Oeste,Redes Sociais,2024-03-01
+57,Gustavo Vieira,Curitiba,PR,Sul,Anúncios Pagos,2023-11-12
+58,Camila Ribeiro,São Paulo,SP,Sudeste,Busca Orgânica,2024-01-14
+59,Larissa Barbosa,Salvador,BA,Nordeste,E-mail Marketing,2024-05-30
+60,Lucas Carvalho,São Paulo,SP,Sudeste,Redes Sociais,2024-09-05
+61,Larissa Dias,Brasília,DF,Centro-Oeste,Indicação,2024-06-30
+62,Gabriela Martins,Brasília,DF,Centro-Oeste,Indicação,2024-05-15
+63,Rodrigo Ribeiro,Rio de Janeiro,RJ,Sudeste,Indicação,2024-05-21
+64,Mariana Martins,Rio de Janeiro,RJ,Sudeste,Indicação,2024-07-12
+65,Leonardo Dias,Belém,PA,Norte,Anúncios Pagos,2023-10-29
+66,Rafaela Ferreira,Porto Alegre,RS,Sul,E-mail Marketing,2023-11-09
+67,Matheus Ribeiro,Salvador,BA,Nordeste,Anúncios Pagos,2025-06-12
+68,Henrique Martins,Brasília,DF,Centro-Oeste,Busca Orgânica,2023-11-15
+69,Ana Soares,Goiânia,GO,Centro-Oeste,Anúncios Pagos,2025-10-06
+70,Mariana Ribeiro,Belo Horizonte,MG,Sudeste,E-mail Marketing,2024-09-03
+71,Henrique Monteiro,Brasília,DF,Centro-Oeste,Anúncios Pagos,2025-08-13
+72,Leonardo Nascimento,Campinas,SP,Sudeste,Busca Orgânica,2024-12-04
+73,Juliana Dias,Salvador,BA,Nordeste,Busca Orgânica,2025-05-05
+74,Ana Gomes,Campinas,SP,Sudeste,Anúncios Pagos,2025-05-16
+75,Amanda Almeida,Belo Horizonte,MG,Sudeste,Redes Sociais,2025-03-07
+76,Karina Dias,São Paulo,SP,Sudeste,Anúncios Pagos,2025-07-10
+77,Felipe Mendes,São Paulo,SP,Sudeste,Anúncios Pagos,2024-04-21
+78,Camila Pereira,Belém,PA,Norte,Redes Sociais,2023-12-14
+79,Mariana Nascimento,Salvador,BA,Nordeste,Anúncios Pagos,2024-06-06
+80,Ana Mendes,Brasília,DF,Centro-Oeste,Indicação,2024-12-09
+81,Rodrigo Santos,Curitiba,PR,Sul,E-mail Marketing,2024-02-02
+82,Rodrigo Dias,Curitiba,PR,Sul,Anúncios Pagos,2024-08-20
+83,Patrícia Barbosa,Fortaleza,CE,Nordeste,Indicação,2024-12-10
+84,Patrícia Ferreira,Salvador,BA,Nordeste,Anúncios Pagos,2024-06-22
+85,Samuel Mendes,Recife,PE,Nordeste,Anúncios Pagos,2024-06-01
+86,Eduarda Nascimento,Campinas,SP,Sudeste,Busca Orgânica,2024-08-23
+87,Felipe Rodrigues,São Paulo,SP,Sudeste,Anúncios Pagos,2024-03-05
+88,Eduarda Carvalho,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2024-11-29
+89,Larissa Martins,Brasília,DF,Centro-Oeste,Redes Sociais,2025-09-12
+90,Juliana Lopes,São Paulo,SP,Sudeste,Anúncios Pagos,2025-11-10
+91,Larissa Fernandes,Salvador,BA,Nordeste,Anúncios Pagos,2025-06-09
+92,Vanessa Pereira,Campinas,SP,Sudeste,Anúncios Pagos,2024-11-02
+93,Leonardo Monteiro,São Paulo,SP,Sudeste,Anúncios Pagos,2024-02-08
+94,Bruno Martins,Porto Alegre,RS,Sul,Redes Sociais,2023-12-25
+95,Isabela Almeida,São Paulo,SP,Sudeste,Busca Orgânica,2024-08-31
+96,Amanda Costa,Recife,PE,Nordeste,Anúncios Pagos,2025-11-09
+97,Larissa Lima,Fortaleza,CE,Nordeste,Anúncios Pagos,2025-11-06
+98,Fernanda Pereira,Florianópolis,SC,Sul,Indicação,2025-07-29
+99,Bruno Pereira,São Paulo,SP,Sudeste,Busca Orgânica,2024-03-05
+100,Thiago Dias,São Paulo,SP,Sudeste,E-mail Marketing,2025-01-19
+101,Gustavo Ferreira,Porto Alegre,RS,Sul,E-mail Marketing,2025-10-05
+102,Karina Gomes,São Paulo,SP,Sudeste,Busca Orgânica,2024-08-15
+103,Juliana Martins,Goiânia,GO,Centro-Oeste,Busca Orgânica,2025-05-29
+104,Pedro Souza,Salvador,BA,Nordeste,Anúncios Pagos,2025-08-31
+105,Henrique Vieira,Recife,PE,Nordeste,Anúncios Pagos,2024-12-12
+106,Eduarda Soares,Porto Alegre,RS,Sul,Busca Orgânica,2024-12-04
+107,Gabriela Carvalho,Manaus,AM,Norte,Redes Sociais,2025-01-13
+108,Matheus Ferreira,Salvador,BA,Nordeste,E-mail Marketing,2024-07-03
+109,Thiago Almeida,Belo Horizonte,MG,Sudeste,Redes Sociais,2024-07-01
+110,Pedro Oliveira,Campinas,SP,Sudeste,Anúncios Pagos,2025-11-07
+111,Juliana Costa,São Paulo,SP,Sudeste,Indicação,2024-04-04
+112,Fernanda Lima,Rio de Janeiro,RJ,Sudeste,Indicação,2025-09-18
+113,Ana Soares,Goiânia,GO,Centro-Oeste,Busca Orgânica,2025-10-07
+114,Pedro Nascimento,Belo Horizonte,MG,Sudeste,Redes Sociais,2025-01-01
+115,Felipe Gomes,São Paulo,SP,Sudeste,Redes Sociais,2024-08-09
+116,Gustavo Lopes,Curitiba,PR,Sul,Anúncios Pagos,2025-11-02
+117,Fernanda Nascimento,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2024-05-24
+118,Mariana Costa,São Paulo,SP,Sudeste,Anúncios Pagos,2025-11-19
+119,Mariana Alves,Salvador,BA,Nordeste,Busca Orgânica,2025-05-26
+120,Tatiana Souza,Fortaleza,CE,Nordeste,Anúncios Pagos,2024-10-04
+121,Ana Nascimento,Curitiba,PR,Sul,Busca Orgânica,2023-11-25
+122,Isabela Rocha,Brasília,DF,Centro-Oeste,Anúncios Pagos,2023-10-13
+123,Thiago Lopes,Belo Horizonte,MG,Sudeste,Busca Orgânica,2023-11-22
+124,Thiago Souza,Fortaleza,CE,Nordeste,Anúncios Pagos,2023-12-15
+125,Daniel Rodrigues,São Paulo,SP,Sudeste,Anúncios Pagos,2024-08-07
+126,Pedro Souza,Curitiba,PR,Sul,Anúncios Pagos,2025-06-02
+127,Olívia Mendes,Curitiba,PR,Sul,Anúncios Pagos,2024-12-27
+128,Matheus Gomes,Curitiba,PR,Sul,Busca Orgânica,2025-10-27
+129,Nathan Rocha,São Paulo,SP,Sudeste,Redes Sociais,2024-03-09
+130,Eduarda Ferreira,São Paulo,SP,Sudeste,Anúncios Pagos,2025-05-31
+131,Camila Pereira,Campinas,SP,Sudeste,Anúncios Pagos,2025-01-07
+132,Olívia Lima,Recife,PE,Nordeste,Redes Sociais,2025-08-08
+133,Mariana Carvalho,São Paulo,SP,Sudeste,Busca Orgânica,2024-03-01
+134,João Oliveira,São Paulo,SP,Sudeste,Indicação,2025-06-01
+135,Tatiana Almeida,São Paulo,SP,Sudeste,Redes Sociais,2025-09-16
+136,Samuel Soares,Curitiba,PR,Sul,Anúncios Pagos,2025-06-04
+137,Matheus Monteiro,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-01-02
+138,Bruno Mendes,Florianópolis,SC,Sul,Busca Orgânica,2023-11-11
+139,Lucas Lopes,Curitiba,PR,Sul,Anúncios Pagos,2024-07-11
+140,Matheus Rocha,Fortaleza,CE,Nordeste,E-mail Marketing,2025-01-24
+141,Caio Costa,Florianópolis,SC,Sul,Indicação,2024-09-02
+142,Vanessa Gomes,Florianópolis,SC,Sul,Anúncios Pagos,2025-11-17
+143,Rodrigo Oliveira,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2024-11-17
+144,Ana Dias,Brasília,DF,Centro-Oeste,Anúncios Pagos,2023-11-25
+145,Gustavo Barbosa,Recife,PE,Nordeste,Redes Sociais,2025-11-17
+146,Samuel Fernandes,São Paulo,SP,Sudeste,Anúncios Pagos,2025-09-15
+147,Bruno Rocha,Porto Alegre,RS,Sul,Busca Orgânica,2024-03-11
+148,Ana Fernandes,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-01-25
+149,Henrique Rocha,Fortaleza,CE,Nordeste,Anúncios Pagos,2025-10-03
+150,Samuel Carvalho,Fortaleza,CE,Nordeste,E-mail Marketing,2024-06-06
+151,João Martins,São Paulo,SP,Sudeste,Redes Sociais,2025-11-03
+152,Eduarda Lima,Recife,PE,Nordeste,Indicação,2024-09-13
+153,Samuel Silva,Campinas,SP,Sudeste,Anúncios Pagos,2025-05-24
+154,Vanessa Rodrigues,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2024-09-05
+155,Juliana Almeida,Goiânia,GO,Centro-Oeste,Indicação,2025-09-14
+156,Juliana Pereira,Brasília,DF,Centro-Oeste,Anúncios Pagos,2024-08-21
+157,Juliana Martins,Belém,PA,Norte,Indicação,2025-07-29
+158,Vanessa Santos,São Paulo,SP,Sudeste,E-mail Marketing,2024-09-04
+159,Patrícia Souza,Curitiba,PR,Sul,Anúncios Pagos,2025-10-09
+160,João Oliveira,Belo Horizonte,MG,Sudeste,E-mail Marketing,2024-09-11
+161,Leonardo Rocha,São Paulo,SP,Sudeste,Anúncios Pagos,2025-08-21
+162,Juliana Costa,Porto Alegre,RS,Sul,Indicação,2025-02-11
+163,Camila Barbosa,São Paulo,SP,Sudeste,Redes Sociais,2024-07-21
+164,Felipe Carvalho,Manaus,AM,Norte,Redes Sociais,2025-09-20
+165,Patrícia Ferreira,Salvador,BA,Nordeste,E-mail Marketing,2023-11-17
+166,Daniel Gomes,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2024-06-07
+167,Lucas Ferreira,São Paulo,SP,Sudeste,Redes Sociais,2024-10-26
+168,Pedro Lopes,Goiânia,GO,Centro-Oeste,Busca Orgânica,2025-01-15
+169,Rodrigo Lima,Florianópolis,SC,Sul,Indicação,2025-01-19
+170,Karina Oliveira,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2025-05-24
+171,Matheus Nascimento,Campinas,SP,Sudeste,Indicação,2024-04-21
+172,Thiago Souza,São Paulo,SP,Sudeste,Anúncios Pagos,2025-05-11
+173,Tatiana Silva,Manaus,AM,Norte,Redes Sociais,2024-07-08
+174,Daniel Barbosa,Salvador,BA,Nordeste,Indicação,2024-07-20
+175,Olívia Barbosa,Fortaleza,CE,Nordeste,Busca Orgânica,2024-04-12
+176,Isabela Rocha,São Paulo,SP,Sudeste,Redes Sociais,2023-11-10
+177,Patrícia Santos,Curitiba,PR,Sul,Redes Sociais,2024-01-01
+178,Amanda Monteiro,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2025-04-05
+179,Gustavo Soares,Curitiba,PR,Sul,Busca Orgânica,2024-03-17
+180,Thiago Gomes,Salvador,BA,Nordeste,Anúncios Pagos,2024-01-26
+181,Eduarda Rodrigues,Recife,PE,Nordeste,Busca Orgânica,2025-08-23
+182,Leonardo Fernandes,Rio de Janeiro,RJ,Sudeste,Indicação,2023-10-15
+183,Henrique Almeida,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2024-06-25
+184,Gustavo Souza,Florianópolis,SC,Sul,Anúncios Pagos,2025-06-26
+185,Amanda Barbosa,São Paulo,SP,Sudeste,Busca Orgânica,2025-01-18
+186,Vinícius Rocha,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2023-11-08
+187,Vanessa Souza,São Paulo,SP,Sudeste,Indicação,2024-02-16
+188,Gustavo Dias,Goiânia,GO,Centro-Oeste,Redes Sociais,2025-04-06
+189,João Carvalho,Florianópolis,SC,Sul,Indicação,2025-06-22
+190,Samuel Santos,Salvador,BA,Nordeste,Busca Orgânica,2024-12-29
+191,Gustavo Souza,Belém,PA,Norte,Anúncios Pagos,2025-07-22
+192,Leonardo Lima,São Paulo,SP,Sudeste,Busca Orgânica,2025-01-08
+193,Nathan Rocha,Porto Alegre,RS,Sul,E-mail Marketing,2023-11-21
+194,Pedro Rodrigues,Recife,PE,Nordeste,Busca Orgânica,2025-04-20
+195,Nathan Pereira,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2025-06-02
+196,João Rodrigues,Curitiba,PR,Sul,Indicação,2024-01-21
+197,Bruno Rodrigues,São Paulo,SP,Sudeste,Indicação,2024-05-31
+198,Bruno Ferreira,Campinas,SP,Sudeste,Busca Orgânica,2024-12-05
+199,Eduarda Lopes,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2025-05-30
+200,Olívia Barbosa,São Paulo,SP,Sudeste,Indicação,2025-08-05
+201,Rodrigo Rocha,Manaus,AM,Norte,Busca Orgânica,2025-02-02
+202,Matheus Dias,São Paulo,SP,Sudeste,Redes Sociais,2024-12-28
+203,Felipe Costa,Porto Alegre,RS,Sul,Busca Orgânica,2024-07-08
+204,Amanda Martins,Belém,PA,Norte,Anúncios Pagos,2025-01-07
+205,Matheus Souza,Recife,PE,Nordeste,Busca Orgânica,2025-08-01
+206,Nathan Carvalho,Belo Horizonte,MG,Sudeste,Busca Orgânica,2024-09-12
+207,Leonardo Carvalho,Salvador,BA,Nordeste,Anúncios Pagos,2024-08-16
+208,Gustavo Rodrigues,Florianópolis,SC,Sul,Anúncios Pagos,2024-01-02
+209,Felipe Carvalho,São Paulo,SP,Sudeste,Redes Sociais,2024-02-11
+210,Caio Dias,São Paulo,SP,Sudeste,Anúncios Pagos,2025-08-12
+211,Matheus Monteiro,São Paulo,SP,Sudeste,Anúncios Pagos,2024-08-15
+212,Nathan Rodrigues,Florianópolis,SC,Sul,Busca Orgânica,2024-01-19
+213,Gustavo Souza,Recife,PE,Nordeste,Anúncios Pagos,2024-12-13
+214,Bruno Barbosa,Goiânia,GO,Centro-Oeste,Indicação,2024-06-30
+215,Samuel Nascimento,Recife,PE,Nordeste,E-mail Marketing,2024-09-24
+216,João Vieira,Florianópolis,SC,Sul,Busca Orgânica,2025-10-28
+217,Bruno Oliveira,Salvador,BA,Nordeste,Busca Orgânica,2024-12-03
+218,Karina Ribeiro,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-05-04
+219,Daniel Rodrigues,São Paulo,SP,Sudeste,Redes Sociais,2025-08-21
+220,Patrícia Dias,Belo Horizonte,MG,Sudeste,Redes Sociais,2024-11-28
+221,Henrique Ribeiro,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2025-08-25
+222,Vinícius Santos,São Paulo,SP,Sudeste,E-mail Marketing,2023-11-26
+223,Vinícius Alves,Recife,PE,Nordeste,Redes Sociais,2024-07-23
+224,Ana Lopes,Salvador,BA,Nordeste,Busca Orgânica,2024-10-24
+225,Olívia Soares,Curitiba,PR,Sul,Redes Sociais,2024-09-27
+226,Camila Carvalho,São Paulo,SP,Sudeste,E-mail Marketing,2024-08-16
+227,Leonardo Nascimento,Porto Alegre,RS,Sul,Anúncios Pagos,2024-11-18
+228,Amanda Ferreira,Fortaleza,CE,Nordeste,Redes Sociais,2025-09-06
+229,Felipe Carvalho,Fortaleza,CE,Nordeste,Busca Orgânica,2025-05-26
+230,Felipe Martins,Brasília,DF,Centro-Oeste,Redes Sociais,2024-05-14
+231,Karina Oliveira,Curitiba,PR,Sul,Busca Orgânica,2025-03-06
+232,Fernanda Ribeiro,Salvador,BA,Nordeste,Indicação,2024-02-29
+233,João Lima,São Paulo,SP,Sudeste,Redes Sociais,2025-11-17
+234,Eduarda Ferreira,Manaus,AM,Norte,Redes Sociais,2025-01-18
+235,Patrícia Dias,Goiânia,GO,Centro-Oeste,Anúncios Pagos,2025-07-12
+236,Amanda Rocha,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-01-23
+237,Vinícius Lima,Porto Alegre,RS,Sul,Anúncios Pagos,2023-12-15
+238,Patrícia Santos,São Paulo,SP,Sudeste,Indicação,2023-12-18
+239,Felipe Barbosa,Porto Alegre,RS,Sul,Anúncios Pagos,2025-05-17
+240,Camila Almeida,Brasília,DF,Centro-Oeste,Anúncios Pagos,2024-04-10
+241,Thiago Soares,São Paulo,SP,Sudeste,Busca Orgânica,2024-01-14
+242,Caio Nascimento,São Paulo,SP,Sudeste,Redes Sociais,2023-11-10
+243,Patrícia Almeida,Curitiba,PR,Sul,Redes Sociais,2024-10-07
+244,Tatiana Martins,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-06-04
+245,Caio Oliveira,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2024-10-30
+246,João Costa,São Paulo,SP,Sudeste,Redes Sociais,2024-09-23
+247,Leonardo Rodrigues,Porto Alegre,RS,Sul,E-mail Marketing,2024-08-13
+248,Caio Rodrigues,Florianópolis,SC,Sul,Indicação,2025-10-26
+249,Felipe Rocha,Florianópolis,SC,Sul,Anúncios Pagos,2023-10-19
+250,Lucas Alves,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2024-04-14
+251,Isabela Rodrigues,São Paulo,SP,Sudeste,Indicação,2024-01-12
+252,Camila Dias,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2024-02-12
+253,João Ferreira,São Paulo,SP,Sudeste,Redes Sociais,2025-07-01
+254,Karina Monteiro,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2025-08-23
+255,Patrícia Barbosa,Campinas,SP,Sudeste,Redes Sociais,2025-01-02
+256,Pedro Gomes,Manaus,AM,Norte,Indicação,2024-04-16
+257,Patrícia Almeida,Recife,PE,Nordeste,Redes Sociais,2025-02-26
+258,Karina Alves,Fortaleza,CE,Nordeste,Busca Orgânica,2024-06-13
+259,Thiago Ribeiro,Curitiba,PR,Sul,Busca Orgânica,2025-03-12
+260,Tatiana Oliveira,Recife,PE,Nordeste,Busca Orgânica,2025-03-09
+261,Matheus Oliveira,Goiânia,GO,Centro-Oeste,Busca Orgânica,2025-01-04
+262,Bruno Carvalho,São Paulo,SP,Sudeste,Anúncios Pagos,2024-05-29
+263,Felipe Ribeiro,São Paulo,SP,Sudeste,Anúncios Pagos,2024-01-10
+264,Caio Rodrigues,São Paulo,SP,Sudeste,Anúncios Pagos,2025-01-26
+265,Isabela Mendes,Salvador,BA,Nordeste,Anúncios Pagos,2023-10-06
+266,Bruno Lima,São Paulo,SP,Sudeste,Busca Orgânica,2025-10-14
+267,Matheus Souza,Recife,PE,Nordeste,Busca Orgânica,2024-02-02
+268,Larissa Rocha,Recife,PE,Nordeste,Anúncios Pagos,2024-01-22
+269,Vanessa Barbosa,Curitiba,PR,Sul,Redes Sociais,2025-05-11
+270,João Gomes,Belo Horizonte,MG,Sudeste,Redes Sociais,2024-06-03
+271,Lucas Dias,Florianópolis,SC,Sul,Anúncios Pagos,2024-10-04
+272,Bruno Martins,Brasília,DF,Centro-Oeste,Busca Orgânica,2024-10-31
+273,Rafaela Monteiro,São Paulo,SP,Sudeste,Indicação,2024-09-18
+274,Gabriela Mendes,Porto Alegre,RS,Sul,Redes Sociais,2024-02-14
+275,Caio Rocha,São Paulo,SP,Sudeste,Redes Sociais,2025-01-18
+276,Thiago Rocha,São Paulo,SP,Sudeste,Busca Orgânica,2025-10-03
+277,Rodrigo Santos,Campinas,SP,Sudeste,Busca Orgânica,2024-04-22
+278,Amanda Gomes,Curitiba,PR,Sul,E-mail Marketing,2025-04-09
+279,Camila Mendes,Porto Alegre,RS,Sul,Anúncios Pagos,2023-11-18
+280,Caio Lima,São Paulo,SP,Sudeste,Anúncios Pagos,2024-11-13
+281,Juliana Costa,Manaus,AM,Norte,Anúncios Pagos,2025-02-21
+282,Samuel Oliveira,Salvador,BA,Nordeste,Busca Orgânica,2025-06-08
+283,Lucas Fernandes,Campinas,SP,Sudeste,Busca Orgânica,2024-08-31
+284,Vinícius Almeida,Porto Alegre,RS,Sul,Anúncios Pagos,2025-09-06
+285,Patrícia Santos,Salvador,BA,Nordeste,E-mail Marketing,2025-06-21
+286,Samuel Rocha,Belém,PA,Norte,E-mail Marketing,2023-12-16
+287,Leonardo Ribeiro,Curitiba,PR,Sul,Redes Sociais,2024-03-12
+288,João Barbosa,Florianópolis,SC,Sul,Anúncios Pagos,2024-02-07
+289,Gustavo Ribeiro,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-06-11
+290,Patrícia Ribeiro,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2025-05-10
+291,Gustavo Martins,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-01-25
+292,Lucas Lopes,Curitiba,PR,Sul,E-mail Marketing,2024-01-29
+293,Rafaela Nascimento,Belo Horizonte,MG,Sudeste,E-mail Marketing,2024-07-19
+294,Vanessa Alves,São Paulo,SP,Sudeste,Indicação,2025-01-05
+295,Patrícia Oliveira,Fortaleza,CE,Nordeste,E-mail Marketing,2024-08-23
+296,Eduarda Fernandes,Curitiba,PR,Sul,Indicação,2024-03-10
+297,Lucas Ribeiro,Curitiba,PR,Sul,Busca Orgânica,2024-04-23
+298,Pedro Lopes,São Paulo,SP,Sudeste,Anúncios Pagos,2024-10-12
+299,Isabela Barbosa,Brasília,DF,Centro-Oeste,Busca Orgânica,2024-11-11
+300,Thiago Soares,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-05-11
+301,Amanda Rocha,São Paulo,SP,Sudeste,Anúncios Pagos,2025-03-13
+302,Lucas Mendes,Manaus,AM,Norte,Anúncios Pagos,2023-11-26
+303,João Gomes,São Paulo,SP,Sudeste,Anúncios Pagos,2025-09-26
+304,Tatiana Oliveira,Campinas,SP,Sudeste,Redes Sociais,2025-04-17
+305,Vinícius Barbosa,Curitiba,PR,Sul,Anúncios Pagos,2024-03-21
+306,João Ferreira,Florianópolis,SC,Sul,Redes Sociais,2025-06-11
+307,Camila Silva,São Paulo,SP,Sudeste,E-mail Marketing,2025-05-13
+308,Nathan Mendes,Curitiba,PR,Sul,Redes Sociais,2023-11-01
+309,Tatiana Rocha,Manaus,AM,Norte,Anúncios Pagos,2025-09-01
+310,Rodrigo Oliveira,Florianópolis,SC,Sul,Busca Orgânica,2024-11-29
+311,Nathan Costa,Porto Alegre,RS,Sul,Anúncios Pagos,2025-10-05
+312,Fernanda Martins,São Paulo,SP,Sudeste,Anúncios Pagos,2025-04-28
+313,Pedro Almeida,São Paulo,SP,Sudeste,Anúncios Pagos,2024-02-22
+314,Tatiana Martins,Brasília,DF,Centro-Oeste,Anúncios Pagos,2024-03-12
+315,Amanda Alves,Recife,PE,Nordeste,Anúncios Pagos,2025-03-11
+316,Vinícius Lopes,São Paulo,SP,Sudeste,E-mail Marketing,2025-03-01
+317,Pedro Alves,Porto Alegre,RS,Sul,Busca Orgânica,2024-07-15
+318,Thiago Gomes,Curitiba,PR,Sul,Indicação,2024-12-15
+319,Rafaela Monteiro,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2023-11-16
+320,Mariana Ribeiro,Curitiba,PR,Sul,Busca Orgânica,2025-02-28
+321,Samuel Barbosa,Florianópolis,SC,Sul,Busca Orgânica,2024-01-08
+322,Caio Fernandes,Goiânia,GO,Centro-Oeste,Redes Sociais,2024-04-21
+323,Leonardo Soares,São Paulo,SP,Sudeste,Busca Orgânica,2025-09-30
+324,Thiago Soares,Belo Horizonte,MG,Sudeste,Redes Sociais,2025-03-11
+325,Amanda Ferreira,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2024-08-02
+326,Vanessa Nascimento,Curitiba,PR,Sul,Anúncios Pagos,2023-10-18
+327,Henrique Carvalho,Porto Alegre,RS,Sul,Indicação,2025-10-12
+328,Bruno Barbosa,Belo Horizonte,MG,Sudeste,E-mail Marketing,2025-05-15
+329,Daniel Vieira,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2025-10-08
+330,Juliana Rodrigues,Fortaleza,CE,Nordeste,Busca Orgânica,2025-05-09
+331,Henrique Alves,São Paulo,SP,Sudeste,Anúncios Pagos,2024-03-04
+332,Nathan Carvalho,Curitiba,PR,Sul,Redes Sociais,2025-01-25
+333,Daniel Nascimento,São Paulo,SP,Sudeste,Busca Orgânica,2024-08-28
+334,Thiago Soares,Rio de Janeiro,RJ,Sudeste,E-mail Marketing,2025-01-13
+335,Caio Fernandes,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2025-10-08
+336,Rafaela Barbosa,Belo Horizonte,MG,Sudeste,E-mail Marketing,2024-07-12
+337,Olívia Gomes,Recife,PE,Nordeste,Redes Sociais,2025-09-06
+338,Amanda Lopes,Rio de Janeiro,RJ,Sudeste,E-mail Marketing,2025-10-08
+339,Henrique Vieira,Florianópolis,SC,Sul,Anúncios Pagos,2024-11-08
+340,João Gomes,São Paulo,SP,Sudeste,E-mail Marketing,2023-12-20
+341,Patrícia Rocha,Campinas,SP,Sudeste,Anúncios Pagos,2024-04-24
+342,Samuel Fernandes,Salvador,BA,Nordeste,Busca Orgânica,2025-06-22
+343,Pedro Pereira,São Paulo,SP,Sudeste,E-mail Marketing,2024-05-19
+344,Daniel Souza,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2024-01-11
+345,Isabela Silva,Manaus,AM,Norte,E-mail Marketing,2024-03-10
+346,Thiago Lopes,Florianópolis,SC,Sul,Redes Sociais,2024-07-21
+347,Daniel Mendes,São Paulo,SP,Sudeste,Anúncios Pagos,2025-03-31
+348,Camila Ferreira,Rio de Janeiro,RJ,Sudeste,Indicação,2023-11-07
+349,Leonardo Lopes,São Paulo,SP,Sudeste,Redes Sociais,2024-07-23
+350,Ana Gomes,Curitiba,PR,Sul,Busca Orgânica,2024-09-08
+351,Vanessa Rodrigues,Brasília,DF,Centro-Oeste,Anúncios Pagos,2024-04-15
+352,Caio Ferreira,Salvador,BA,Nordeste,Redes Sociais,2025-10-05
+353,Caio Gomes,Curitiba,PR,Sul,Redes Sociais,2024-03-28
+354,Leonardo Carvalho,Curitiba,PR,Sul,Busca Orgânica,2025-08-16
+355,Isabela Lopes,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-06-24
+356,Patrícia Mendes,Campinas,SP,Sudeste,Anúncios Pagos,2025-05-19
+357,Ana Lima,Florianópolis,SC,Sul,Redes Sociais,2023-12-03
+358,Rodrigo Gomes,São Paulo,SP,Sudeste,Redes Sociais,2025-09-20
+359,Henrique Rocha,Goiânia,GO,Centro-Oeste,Anúncios Pagos,2025-06-21
+360,Isabela Lopes,São Paulo,SP,Sudeste,Redes Sociais,2025-06-12
+361,Thiago Mendes,Curitiba,PR,Sul,Redes Sociais,2024-05-11
+362,Felipe Soares,Belo Horizonte,MG,Sudeste,Redes Sociais,2023-12-19
+363,Henrique Santos,Fortaleza,CE,Nordeste,E-mail Marketing,2024-04-25
+364,João Ferreira,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2024-01-28
+365,Vanessa Oliveira,Brasília,DF,Centro-Oeste,Anúncios Pagos,2023-11-26
+366,Larissa Almeida,Curitiba,PR,Sul,Anúncios Pagos,2025-08-19
+367,Bruno Martins,Campinas,SP,Sudeste,Busca Orgânica,2024-05-11
+368,Camila Carvalho,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2023-12-01
+369,Eduarda Lopes,São Paulo,SP,Sudeste,Anúncios Pagos,2024-02-16
+370,Larissa Ribeiro,Belém,PA,Norte,Anúncios Pagos,2024-10-21
+371,Isabela Rocha,Brasília,DF,Centro-Oeste,Busca Orgânica,2025-04-03
+372,Isabela Monteiro,Manaus,AM,Norte,Indicação,2025-11-13
+373,Vinícius Almeida,Florianópolis,SC,Sul,Anúncios Pagos,2025-03-28
+374,Olívia Pereira,Belo Horizonte,MG,Sudeste,Busca Orgânica,2024-04-11
+375,Henrique Santos,Fortaleza,CE,Nordeste,Anúncios Pagos,2023-10-17
+376,Eduarda Souza,Porto Alegre,RS,Sul,Anúncios Pagos,2025-08-19
+377,Daniel Pereira,Salvador,BA,Nordeste,Anúncios Pagos,2024-05-27
+378,Daniel Rodrigues,Curitiba,PR,Sul,Anúncios Pagos,2025-10-19
+379,Amanda Pereira,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2025-08-07
+380,Larissa Gomes,Campinas,SP,Sudeste,Anúncios Pagos,2025-05-28
+381,Lucas Rocha,Florianópolis,SC,Sul,Anúncios Pagos,2023-11-18
+382,Juliana Soares,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2024-03-01
+383,Lucas Mendes,Curitiba,PR,Sul,Busca Orgânica,2024-05-18
+384,João Almeida,Goiânia,GO,Centro-Oeste,Anúncios Pagos,2024-11-30
+385,Isabela Martins,Campinas,SP,Sudeste,Busca Orgânica,2025-07-24
+386,Patrícia Ribeiro,São Paulo,SP,Sudeste,Redes Sociais,2024-04-13
+387,Juliana Dias,Porto Alegre,RS,Sul,Busca Orgânica,2023-12-14
+388,Nathan Lopes,São Paulo,SP,Sudeste,E-mail Marketing,2024-08-06
+389,Ana Alves,Goiânia,GO,Centro-Oeste,E-mail Marketing,2024-01-29
+390,Thiago Pereira,Salvador,BA,Nordeste,Redes Sociais,2024-11-10
+391,Amanda Mendes,Campinas,SP,Sudeste,Anúncios Pagos,2025-07-26
+392,Rafaela Ribeiro,Curitiba,PR,Sul,Anúncios Pagos,2024-01-09
+393,Thiago Mendes,Fortaleza,CE,Nordeste,E-mail Marketing,2024-10-14
+394,Camila Vieira,Brasília,DF,Centro-Oeste,Redes Sociais,2023-10-17
+395,Larissa Gomes,São Paulo,SP,Sudeste,Anúncios Pagos,2024-10-23
+396,Pedro Lopes,Curitiba,PR,Sul,E-mail Marketing,2024-09-10
+397,Vanessa Monteiro,Porto Alegre,RS,Sul,Anúncios Pagos,2024-03-21
+398,Fernanda Ferreira,São Paulo,SP,Sudeste,Anúncios Pagos,2024-04-06
+399,Daniel Soares,São Paulo,SP,Sudeste,Indicação,2025-08-15
+400,Ana Carvalho,São Paulo,SP,Sudeste,Redes Sociais,2023-12-09
+401,Ana Alves,Curitiba,PR,Sul,Anúncios Pagos,2025-06-24
+402,Thiago Dias,Belo Horizonte,MG,Sudeste,Busca Orgânica,2025-04-17
+403,Bruno Soares,Salvador,BA,Nordeste,Anúncios Pagos,2024-07-20
+404,Matheus Ferreira,São Paulo,SP,Sudeste,Busca Orgânica,2024-03-01
+405,Rafaela Ribeiro,Campinas,SP,Sudeste,Anúncios Pagos,2024-10-17
+406,Rodrigo Vieira,Campinas,SP,Sudeste,Redes Sociais,2024-08-03
+407,Felipe Rocha,Belém,PA,Norte,Redes Sociais,2023-11-02
+408,Juliana Martins,Curitiba,PR,Sul,Busca Orgânica,2023-10-10
+409,Felipe Lopes,Fortaleza,CE,Nordeste,Redes Sociais,2024-09-04
+410,Gabriela Soares,Goiânia,GO,Centro-Oeste,Busca Orgânica,2025-09-08
+411,Thiago Lima,São Paulo,SP,Sudeste,Busca Orgânica,2024-07-14
+412,Camila Ferreira,Goiânia,GO,Centro-Oeste,Anúncios Pagos,2024-04-30
+413,Leonardo Oliveira,Campinas,SP,Sudeste,Anúncios Pagos,2025-05-03
+414,Juliana Dias,Brasília,DF,Centro-Oeste,Anúncios Pagos,2025-11-12
+415,Felipe Soares,Salvador,BA,Nordeste,Anúncios Pagos,2024-01-09
+416,Eduarda Costa,Porto Alegre,RS,Sul,Redes Sociais,2025-06-01
+417,Amanda Silva,Porto Alegre,RS,Sul,Indicação,2025-01-04
+418,Fernanda Fernandes,Goiânia,GO,Centro-Oeste,Anúncios Pagos,2025-08-27
+419,Juliana Oliveira,Recife,PE,Nordeste,Anúncios Pagos,2024-06-09
+420,Felipe Lima,São Paulo,SP,Sudeste,Redes Sociais,2025-07-11
+421,Juliana Costa,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-08-11
+422,Samuel Souza,São Paulo,SP,Sudeste,Busca Orgânica,2025-01-02
+423,Larissa Souza,São Paulo,SP,Sudeste,Anúncios Pagos,2024-01-04
+424,Amanda Martins,São Paulo,SP,Sudeste,Anúncios Pagos,2023-12-26
+425,Pedro Vieira,Curitiba,PR,Sul,Redes Sociais,2024-03-22
+426,Vinícius Lima,Belo Horizonte,MG,Sudeste,Busca Orgânica,2024-12-19
+427,Vinícius Lopes,Recife,PE,Nordeste,Anúncios Pagos,2024-06-09
+428,Vanessa Barbosa,Porto Alegre,RS,Sul,Anúncios Pagos,2024-02-16
+429,Leonardo Costa,Fortaleza,CE,Nordeste,Anúncios Pagos,2024-09-02
+430,Matheus Rocha,Manaus,AM,Norte,Busca Orgânica,2024-08-24
+431,Mariana Lopes,Rio de Janeiro,RJ,Sudeste,E-mail Marketing,2024-08-22
+432,Vanessa Vieira,Recife,PE,Nordeste,Anúncios Pagos,2024-07-14
+433,Leonardo Ribeiro,São Paulo,SP,Sudeste,Anúncios Pagos,2025-05-29
+434,Lucas Dias,Recife,PE,Nordeste,Busca Orgânica,2025-10-14
+435,Nathan Almeida,Recife,PE,Nordeste,Indicação,2023-12-10
+436,Larissa Dias,Belo Horizonte,MG,Sudeste,Redes Sociais,2024-06-04
+437,João Nascimento,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2025-01-02
+438,Thiago Vieira,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-09-08
+439,Camila Ribeiro,Salvador,BA,Nordeste,Indicação,2025-05-31
+440,Felipe Souza,Recife,PE,Nordeste,Redes Sociais,2024-09-28
+441,Camila Vieira,Belém,PA,Norte,Redes Sociais,2024-11-13
+442,Caio Carvalho,São Paulo,SP,Sudeste,Busca Orgânica,2024-05-15
+443,Olívia Almeida,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-08-26
+444,João Ribeiro,Belém,PA,Norte,Anúncios Pagos,2024-07-29
+445,Felipe Souza,Fortaleza,CE,Nordeste,Redes Sociais,2024-09-21
+446,Rodrigo Alves,Curitiba,PR,Sul,Anúncios Pagos,2024-01-08
+447,Patrícia Costa,São Paulo,SP,Sudeste,Busca Orgânica,2025-09-27
+448,Caio Rocha,São Paulo,SP,Sudeste,Indicação,2025-10-28
+449,Lucas Fernandes,São Paulo,SP,Sudeste,Anúncios Pagos,2025-01-16
+450,Leonardo Rocha,São Paulo,SP,Sudeste,Redes Sociais,2024-12-16
+451,Mariana Almeida,Porto Alegre,RS,Sul,Anúncios Pagos,2025-09-21
+452,Samuel Mendes,Salvador,BA,Nordeste,Indicação,2025-05-14
+453,Lucas Ribeiro,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2024-06-25
+454,Vanessa Soares,Manaus,AM,Norte,Anúncios Pagos,2024-11-01
+455,Henrique Ribeiro,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2024-03-25
+456,Vinícius Barbosa,Porto Alegre,RS,Sul,Redes Sociais,2024-08-16
+457,Vinícius Souza,São Paulo,SP,Sudeste,Redes Sociais,2025-03-07
+458,Isabela Vieira,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2025-07-12
+459,Lucas Fernandes,São Paulo,SP,Sudeste,Anúncios Pagos,2024-04-09
+460,Patrícia Barbosa,São Paulo,SP,Sudeste,Anúncios Pagos,2023-10-10
+461,Mariana Martins,Manaus,AM,Norte,Anúncios Pagos,2025-02-18
+462,Vanessa Carvalho,Salvador,BA,Nordeste,Anúncios Pagos,2024-03-20
+463,Bruno Mendes,São Paulo,SP,Sudeste,Busca Orgânica,2024-05-18
+464,Karina Mendes,Belo Horizonte,MG,Sudeste,Redes Sociais,2025-02-19
+465,Henrique Vieira,São Paulo,SP,Sudeste,Redes Sociais,2024-10-10
+466,Camila Mendes,Salvador,BA,Nordeste,Anúncios Pagos,2024-12-09
+467,Pedro Gomes,Brasília,DF,Centro-Oeste,Busca Orgânica,2024-06-26
+468,Felipe Almeida,Brasília,DF,Centro-Oeste,Busca Orgânica,2024-05-30
+469,Fernanda Nascimento,Porto Alegre,RS,Sul,Anúncios Pagos,2025-06-22
+470,Nathan Alves,Fortaleza,CE,Nordeste,Anúncios Pagos,2025-03-29
+471,Karina Costa,Manaus,AM,Norte,Anúncios Pagos,2025-05-09
+472,Gabriela Rodrigues,Manaus,AM,Norte,Indicação,2023-11-30
+473,Isabela Nascimento,Brasília,DF,Centro-Oeste,Busca Orgânica,2025-09-28
+474,Pedro Mendes,Fortaleza,CE,Nordeste,Anúncios Pagos,2024-02-23
+475,Samuel Rocha,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-07-10
+476,Felipe Martins,Curitiba,PR,Sul,Busca Orgânica,2024-10-12
+477,Vanessa Costa,Porto Alegre,RS,Sul,Indicação,2025-10-20
+478,Rodrigo Rocha,Florianópolis,SC,Sul,Anúncios Pagos,2023-12-04
+479,Leonardo Alves,Manaus,AM,Norte,Indicação,2025-02-18
+480,Tatiana Costa,Curitiba,PR,Sul,Busca Orgânica,2025-02-08
+481,Daniel Santos,São Paulo,SP,Sudeste,Indicação,2025-01-13
+482,Karina Almeida,Belo Horizonte,MG,Sudeste,E-mail Marketing,2024-12-12
+483,Isabela Rocha,Rio de Janeiro,RJ,Sudeste,Indicação,2024-07-07
+484,Gustavo Lima,São Paulo,SP,Sudeste,Redes Sociais,2025-07-26
+485,Leonardo Rocha,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2024-05-27
+486,Felipe Nascimento,São Paulo,SP,Sudeste,Busca Orgânica,2023-12-19
+487,Olívia Soares,Florianópolis,SC,Sul,Busca Orgânica,2025-09-12
+488,Henrique Carvalho,Salvador,BA,Nordeste,Anúncios Pagos,2024-05-22
+489,Gabriela Souza,Rio de Janeiro,RJ,Sudeste,Indicação,2024-02-18
+490,Isabela Rocha,Belém,PA,Norte,Busca Orgânica,2025-03-27
+491,Karina Almeida,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2025-11-05
+492,Larissa Barbosa,Florianópolis,SC,Sul,Indicação,2023-12-28
+493,Isabela Mendes,São Paulo,SP,Sudeste,Redes Sociais,2024-09-24
+494,Amanda Rodrigues,Campinas,SP,Sudeste,Redes Sociais,2024-06-11
+495,Tatiana Mendes,Goiânia,GO,Centro-Oeste,Busca Orgânica,2025-08-05
+496,Nathan Soares,Porto Alegre,RS,Sul,Busca Orgânica,2024-11-05
+497,Daniel Pereira,Belo Horizonte,MG,Sudeste,Busca Orgânica,2025-02-23
+498,Eduarda Soares,Brasília,DF,Centro-Oeste,Busca Orgânica,2024-10-04
+499,Isabela Martins,Brasília,DF,Centro-Oeste,Anúncios Pagos,2024-10-09
+500,Lucas Mendes,Belo Horizonte,MG,Sudeste,E-mail Marketing,2023-12-14
+501,Eduarda Silva,Campinas,SP,Sudeste,Busca Orgânica,2023-12-01
+502,Leonardo Soares,Campinas,SP,Sudeste,Redes Sociais,2024-11-29
+503,Leonardo Oliveira,Porto Alegre,RS,Sul,Anúncios Pagos,2024-03-05
+504,Vinícius Oliveira,Curitiba,PR,Sul,Busca Orgânica,2024-03-08
+505,Leonardo Vieira,Porto Alegre,RS,Sul,Indicação,2025-08-28
+506,Vinícius Nascimento,Belo Horizonte,MG,Sudeste,E-mail Marketing,2024-06-01
+507,Felipe Carvalho,São Paulo,SP,Sudeste,Redes Sociais,2023-11-26
+508,Lucas Souza,São Paulo,SP,Sudeste,Busca Orgânica,2023-10-12
+509,Fernanda Soares,Curitiba,PR,Sul,Indicação,2024-06-22
+510,Isabela Monteiro,Recife,PE,Nordeste,Busca Orgânica,2024-01-29
+511,Bruno Costa,Fortaleza,CE,Nordeste,Busca Orgânica,2023-12-05
+512,Eduarda Lopes,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2025-02-23
+513,Karina Ribeiro,São Paulo,SP,Sudeste,Redes Sociais,2025-05-10
+514,Henrique Pereira,Salvador,BA,Nordeste,Busca Orgânica,2023-10-13
+515,Thiago Ribeiro,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2023-11-06
+516,Larissa Pereira,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-10-07
+517,Eduarda Vieira,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2023-11-23
+518,Camila Martins,São Paulo,SP,Sudeste,Anúncios Pagos,2024-07-16
+519,Vinícius Costa,São Paulo,SP,Sudeste,Anúncios Pagos,2024-10-12
+520,Vinícius Monteiro,Porto Alegre,RS,Sul,Anúncios Pagos,2025-05-28
+521,Mariana Monteiro,Brasília,DF,Centro-Oeste,Redes Sociais,2024-06-08
+522,Larissa Silva,São Paulo,SP,Sudeste,Anúncios Pagos,2025-09-10
+523,Caio Silva,Recife,PE,Nordeste,Anúncios Pagos,2025-10-25
+524,Gabriela Alves,Curitiba,PR,Sul,Busca Orgânica,2025-02-15
+525,João Nascimento,Campinas,SP,Sudeste,Busca Orgânica,2024-05-25
+526,Larissa Nascimento,Brasília,DF,Centro-Oeste,Anúncios Pagos,2025-11-04
+527,Gabriela Soares,São Paulo,SP,Sudeste,Indicação,2023-12-16
+528,Daniel Carvalho,Florianópolis,SC,Sul,Busca Orgânica,2024-07-25
+529,Amanda Martins,Salvador,BA,Nordeste,Redes Sociais,2024-08-21
+530,Olívia Oliveira,Goiânia,GO,Centro-Oeste,Busca Orgânica,2025-05-21
+531,Gabriela Ferreira,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2024-02-01
+532,Nathan Almeida,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-01-31
+533,Vinícius Nascimento,Salvador,BA,Nordeste,Busca Orgânica,2024-08-31
+534,Pedro Ribeiro,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-08-02
+535,Lucas Silva,Manaus,AM,Norte,Indicação,2025-04-22
+536,Pedro Souza,Belo Horizonte,MG,Sudeste,Indicação,2024-02-21
+537,Daniel Mendes,Belém,PA,Norte,Busca Orgânica,2024-11-14
+538,Felipe Vieira,Porto Alegre,RS,Sul,E-mail Marketing,2023-12-16
+539,Eduarda Alves,Brasília,DF,Centro-Oeste,Anúncios Pagos,2024-02-09
+540,Caio Souza,São Paulo,SP,Sudeste,Anúncios Pagos,2024-03-21
+541,Matheus Monteiro,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2025-08-30
+542,Fernanda Alves,Brasília,DF,Centro-Oeste,Busca Orgânica,2024-12-30
+543,Camila Barbosa,Porto Alegre,RS,Sul,Busca Orgânica,2024-07-29
+544,Thiago Santos,São Paulo,SP,Sudeste,Anúncios Pagos,2024-12-03
+545,Pedro Rocha,Belém,PA,Norte,Anúncios Pagos,2023-10-20
+546,Fernanda Lopes,Curitiba,PR,Sul,Anúncios Pagos,2025-05-02
+547,Juliana Lima,São Paulo,SP,Sudeste,Anúncios Pagos,2024-05-12
+548,Samuel Santos,Fortaleza,CE,Nordeste,Anúncios Pagos,2024-10-01
+549,Olívia Ferreira,São Paulo,SP,Sudeste,Redes Sociais,2024-06-29
+550,Daniel Mendes,Belém,PA,Norte,Busca Orgânica,2024-11-01
+551,Lucas Ferreira,São Paulo,SP,Sudeste,Anúncios Pagos,2025-10-25
+552,Bruno Nascimento,Salvador,BA,Nordeste,E-mail Marketing,2025-04-30
+553,Mariana Lopes,Curitiba,PR,Sul,Busca Orgânica,2023-11-08
+554,Olívia Barbosa,São Paulo,SP,Sudeste,Anúncios Pagos,2023-10-01
+555,Mariana Rodrigues,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-08-27
+556,João Vieira,Salvador,BA,Nordeste,Busca Orgânica,2024-01-22
+557,Gustavo Oliveira,Rio de Janeiro,RJ,Sudeste,E-mail Marketing,2024-11-09
+558,Caio Gomes,Rio de Janeiro,RJ,Sudeste,E-mail Marketing,2025-10-19
+559,Vanessa Rocha,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2025-04-28
+560,Fernanda Pereira,Florianópolis,SC,Sul,Indicação,2024-10-22
+561,Tatiana Rodrigues,São Paulo,SP,Sudeste,Busca Orgânica,2025-09-18
+562,Leonardo Mendes,Manaus,AM,Norte,Busca Orgânica,2025-06-08
+563,Olívia Rocha,Curitiba,PR,Sul,E-mail Marketing,2024-02-22
+564,Eduarda Pereira,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-07-13
+565,Felipe Nascimento,Florianópolis,SC,Sul,Redes Sociais,2024-09-08
+566,Rafaela Alves,Campinas,SP,Sudeste,Busca Orgânica,2024-06-19
+567,Ana Santos,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2024-03-19
+568,Vanessa Martins,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-02-02
+569,Olívia Ferreira,Belo Horizonte,MG,Sudeste,Indicação,2023-11-04
+570,Amanda Lima,Manaus,AM,Norte,Busca Orgânica,2024-03-23
+571,Karina Monteiro,São Paulo,SP,Sudeste,E-mail Marketing,2024-01-04
+572,Thiago Nascimento,São Paulo,SP,Sudeste,E-mail Marketing,2024-03-17
+573,Matheus Ferreira,São Paulo,SP,Sudeste,Anúncios Pagos,2024-04-12
+574,Rafaela Dias,Campinas,SP,Sudeste,Busca Orgânica,2023-11-20
+575,Vanessa Rodrigues,São Paulo,SP,Sudeste,Busca Orgânica,2023-12-29
+576,Thiago Alves,São Paulo,SP,Sudeste,Busca Orgânica,2025-07-15
+577,Felipe Lopes,Fortaleza,CE,Nordeste,Anúncios Pagos,2024-11-11
+578,Rafaela Oliveira,Porto Alegre,RS,Sul,Anúncios Pagos,2024-10-14
+579,Gustavo Ferreira,Belo Horizonte,MG,Sudeste,Busca Orgânica,2025-01-19
+580,Samuel Vieira,São Paulo,SP,Sudeste,Redes Sociais,2025-08-14
+581,Fernanda Fernandes,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2024-05-20
+582,Juliana Soares,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2025-01-29
+583,Pedro Lopes,Campinas,SP,Sudeste,Anúncios Pagos,2025-10-01
+584,João Souza,Goiânia,GO,Centro-Oeste,Anúncios Pagos,2024-03-20
+585,Mariana Rodrigues,São Paulo,SP,Sudeste,Busca Orgânica,2025-08-30
+586,João Barbosa,Campinas,SP,Sudeste,E-mail Marketing,2023-12-08
+587,Leonardo Fernandes,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2025-01-12
+588,Ana Nascimento,Porto Alegre,RS,Sul,Anúncios Pagos,2024-12-03
+589,João Rodrigues,Curitiba,PR,Sul,Redes Sociais,2024-01-11
+590,Gabriela Gomes,Brasília,DF,Centro-Oeste,Indicação,2024-11-24
+591,Vanessa Vieira,Porto Alegre,RS,Sul,Busca Orgânica,2024-07-09
+592,Leonardo Santos,Rio de Janeiro,RJ,Sudeste,Indicação,2025-09-07
+593,Thiago Lima,Brasília,DF,Centro-Oeste,Busca Orgânica,2024-08-06
+594,Vanessa Nascimento,Florianópolis,SC,Sul,E-mail Marketing,2024-05-21
+595,Patrícia Mendes,Fortaleza,CE,Nordeste,Busca Orgânica,2024-11-30
+596,Felipe Alves,Belo Horizonte,MG,Sudeste,E-mail Marketing,2024-11-20
+597,Gustavo Santos,Curitiba,PR,Sul,Busca Orgânica,2024-08-14
+598,Leonardo Rodrigues,Recife,PE,Nordeste,Anúncios Pagos,2025-05-05
+599,Mariana Alves,Fortaleza,CE,Nordeste,Busca Orgânica,2025-01-10
+600,Gustavo Nascimento,São Paulo,SP,Sudeste,Anúncios Pagos,2025-01-18
+601,Henrique Dias,São Paulo,SP,Sudeste,Anúncios Pagos,2025-05-31
+602,Thiago Vieira,Curitiba,PR,Sul,Anúncios Pagos,2024-06-21
+603,Felipe Gomes,São Paulo,SP,Sudeste,Busca Orgânica,2025-05-08
+604,Nathan Pereira,Porto Alegre,RS,Sul,Redes Sociais,2024-07-02
+605,Bruno Mendes,Manaus,AM,Norte,Redes Sociais,2025-01-28
+606,Lucas Barbosa,Fortaleza,CE,Nordeste,Busca Orgânica,2025-06-14
+607,Vinícius Nascimento,Manaus,AM,Norte,Redes Sociais,2024-12-07
+608,Fernanda Almeida,Campinas,SP,Sudeste,Anúncios Pagos,2025-08-24
+609,Leonardo Vieira,São Paulo,SP,Sudeste,Anúncios Pagos,2025-08-09
+610,Gustavo Fernandes,Porto Alegre,RS,Sul,Redes Sociais,2024-08-01
+611,Thiago Oliveira,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-08-28
+612,Rafaela Rocha,Salvador,BA,Nordeste,Indicação,2024-08-01
+613,Pedro Santos,Fortaleza,CE,Nordeste,Indicação,2025-06-06
+614,Amanda Dias,São Paulo,SP,Sudeste,Busca Orgânica,2025-02-21
+615,Rafaela Carvalho,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2025-05-20
+616,Mariana Costa,Salvador,BA,Nordeste,Busca Orgânica,2025-03-31
+617,Thiago Dias,Rio de Janeiro,RJ,Sudeste,Anúncios Pagos,2024-03-23
+618,Lucas Gomes,São Paulo,SP,Sudeste,Busca Orgânica,2024-06-21
+619,Lucas Dias,Brasília,DF,Centro-Oeste,Redes Sociais,2024-05-15
+620,Vinícius Carvalho,Recife,PE,Nordeste,Anúncios Pagos,2024-06-23
+621,Rodrigo Souza,Belo Horizonte,MG,Sudeste,Indicação,2025-05-20
+622,Eduarda Lopes,Brasília,DF,Centro-Oeste,Anúncios Pagos,2025-08-28
+623,Vinícius Carvalho,São Paulo,SP,Sudeste,Indicação,2024-02-18
+624,Caio Carvalho,Belém,PA,Norte,Indicação,2025-01-11
+625,Lucas Mendes,São Paulo,SP,Sudeste,Anúncios Pagos,2024-03-30
+626,Daniel Silva,Belo Horizonte,MG,Sudeste,Busca Orgânica,2024-03-21
+627,Karina Lopes,Recife,PE,Nordeste,Redes Sociais,2024-02-10
+628,Matheus Martins,Belo Horizonte,MG,Sudeste,Anúncios Pagos,2023-10-05
+629,Mariana Monteiro,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-08-25
+630,Mariana Silva,Florianópolis,SC,Sul,Redes Sociais,2024-06-11
+631,Fernanda Gomes,São Paulo,SP,Sudeste,Anúncios Pagos,2025-05-25
+632,Eduarda Santos,Campinas,SP,Sudeste,Anúncios Pagos,2025-10-15
+633,Caio Carvalho,Brasília,DF,Centro-Oeste,E-mail Marketing,2024-09-15
+634,Vanessa Ribeiro,Recife,PE,Nordeste,Busca Orgânica,2024-11-17
+635,Olívia Monteiro,Belém,PA,Norte,Busca Orgânica,2023-10-23
+636,Karina Souza,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2023-11-08
+637,Rafaela Mendes,Curitiba,PR,Sul,Busca Orgânica,2023-11-19
+638,Bruno Santos,Florianópolis,SC,Sul,Anúncios Pagos,2024-10-24
+639,Rafaela Lopes,Salvador,BA,Nordeste,Busca Orgânica,2025-09-02
+640,Vinícius Carvalho,Florianópolis,SC,Sul,Redes Sociais,2024-07-03
+641,Isabela Carvalho,Fortaleza,CE,Nordeste,Busca Orgânica,2025-10-06
+642,Tatiana Souza,Recife,PE,Nordeste,Anúncios Pagos,2025-06-15
+643,Rafaela Soares,Manaus,AM,Norte,Anúncios Pagos,2024-11-23
+644,Camila Fernandes,Belo Horizonte,MG,Sudeste,Busca Orgânica,2025-02-04
+645,Ana Silva,Florianópolis,SC,Sul,E-mail Marketing,2025-05-10
+646,João Oliveira,Recife,PE,Nordeste,Busca Orgânica,2025-10-10
+647,Rafaela Rocha,São Paulo,SP,Sudeste,E-mail Marketing,2024-07-30
+648,Daniel Souza,Fortaleza,CE,Nordeste,Indicação,2024-07-24
+649,Amanda Carvalho,Salvador,BA,Nordeste,Busca Orgânica,2025-11-15
+650,Ana Rodrigues,Florianópolis,SC,Sul,Busca Orgânica,2024-10-01
+651,Samuel Monteiro,São Paulo,SP,Sudeste,Indicação,2024-04-05
+652,Leonardo Almeida,Campinas,SP,Sudeste,Anúncios Pagos,2025-02-01
+653,Karina Souza,São Paulo,SP,Sudeste,Redes Sociais,2024-03-12
+654,Thiago Vieira,Florianópolis,SC,Sul,Busca Orgânica,2024-10-23
+655,Bruno Dias,Brasília,DF,Centro-Oeste,Redes Sociais,2024-02-11
+656,Vanessa Souza,Brasília,DF,Centro-Oeste,Anúncios Pagos,2023-12-04
+657,Amanda Silva,Salvador,BA,Nordeste,Redes Sociais,2025-10-31
+658,Olívia Dias,Brasília,DF,Centro-Oeste,Anúncios Pagos,2025-09-04
+659,Gabriela Carvalho,Florianópolis,SC,Sul,Busca Orgânica,2024-09-19
+660,Juliana Rodrigues,Fortaleza,CE,Nordeste,Anúncios Pagos,2025-06-19
+661,Karina Soares,Fortaleza,CE,Nordeste,Indicação,2024-03-18
+662,Vanessa Costa,Campinas,SP,Sudeste,E-mail Marketing,2023-11-21
+663,Juliana Martins,Fortaleza,CE,Nordeste,Busca Orgânica,2024-12-28
+664,Patrícia Oliveira,Brasília,DF,Centro-Oeste,Anúncios Pagos,2024-01-30
+665,Bruno Souza,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2025-04-15
+666,Felipe Barbosa,Manaus,AM,Norte,Redes Sociais,2025-03-04
+667,Rodrigo Costa,Rio de Janeiro,RJ,Sudeste,Busca Orgânica,2024-05-16
+668,Caio Fernandes,Recife,PE,Nordeste,Redes Sociais,2025-10-03
+669,Patrícia Souza,São Paulo,SP,Sudeste,Redes Sociais,2023-10-03
+670,Tatiana Fernandes,Curitiba,PR,Sul,Redes Sociais,2023-11-16
+671,Vanessa Rodrigues,Fortaleza,CE,Nordeste,Redes Sociais,2024-11-23
+672,Mariana Alves,São Paulo,SP,Sudeste,Indicação,2024-05-08
+673,Mariana Nascimento,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2023-11-17
+674,Henrique Mendes,Brasília,DF,Centro-Oeste,Anúncios Pagos,2025-05-26
+675,Isabela Lopes,São Paulo,SP,Sudeste,Redes Sociais,2025-04-19
+676,Thiago Soares,Recife,PE,Nordeste,E-mail Marketing,2025-09-08
+677,Isabela Souza,Rio de Janeiro,RJ,Sudeste,Redes Sociais,2024-08-25
+678,Juliana Carvalho,Manaus,AM,Norte,E-mail Marketing,2025-11-19
+679,Leonardo Costa,Manaus,AM,Norte,Anúncios Pagos,2024-02-14
+680,Vinícius Nascimento,Curitiba,PR,Sul,Anúncios Pagos,2025-10-24
